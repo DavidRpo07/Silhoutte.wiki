@@ -10,8 +10,8 @@ Incluye la gestión de usuarios y autenticación, la exploración de productos c
 ### Actores involucrados:
 * Visitante: puede explorar productos y registrarse.
 * Usuario Cliente: gestiona su perfil, agrega productos al carrito, realiza pedidos, paga (simulado) y recibe recomendaciones del Asistente.
-* 	•	Administrador: administra el catálogo (productos, categorías, stock), supervisa pedidos y gestiona reglas de negocio.
-* 	•	Asistente de Estilo (IA): motor interno que procesa datos del usuario y genera sugerencias personalizadas.
+* Administrador: administra el catálogo (productos, categorías, stock), supervisa pedidos y gestiona reglas de negocio.
+* Asistente de Estilo (IA): motor interno que procesa datos del usuario y genera sugerencias personalizadas.
 
 ### Beneficio de la propuesta:
 La plataforma mejora la experiencia de compra del cliente al reducir la indecisión, aumentar la satisfacción mediante recomendaciones inteligentes y optimizar el proceso de adquisición de productos. Para el negocio, esto se traduce en mayor tasa de conversión, fidelización de clientes y diferenciación competitiva frente a ecommerce tradicionales que solo ofrecen catálogos de productos.
